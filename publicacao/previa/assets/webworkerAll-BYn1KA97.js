@@ -1,0 +1,1 @@
+import"./PixiBoard-pm7d8ndl.js";import"./init-CiM1BS7e.js";
